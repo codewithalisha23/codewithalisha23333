@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curated Home | Modern Elegance</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#ebd0b4",
+              "on-error": "#fff7f6",
+              "on-primary-fixed": "#4e3c28",
+              "primary-fixed": "#fadec1",
+              "inverse-surface": "#0e0e0c",
+              "on-background": "#31332c",
+              "on-error-container": "#742410",
+              "surface-container-low": "#f5f4ed",
+              "error": "#9e422c",
+              "tertiary-dim": "#535353",
+              "tertiary": "#5f5f5f",
+              "outline-variant": "#b1b3a9",
+              "outline": "#797c73",
+              "on-secondary": "#fdf8f1",
+              "tertiary-container": "#f6f3f2",
+              "surface": "#fbf9f4",
+              "inverse-primary": "#fde1c4",
+              "on-surface-variant": "#5e6058",
+              "surface-container-high": "#e8e9e0",
+              "surface-container": "#efeee6",
+              "primary-dim": "#624f39",
+              "secondary-container": "#e6e2db",
+              "on-tertiary": "#fbf8f8",
+              "on-surface": "#31332c",
+              "tertiary-fixed": "#f6f3f2",
+              "on-primary-container": "#614e39",
+              "inverse-on-surface": "#9e9d99",
+              "tertiary-fixed-dim": "#e7e5e4",
+              "background": "#fbf9f4",
+              "on-tertiary-fixed-variant": "#676666",
+              "surface-tint": "#6f5b44",
+              "primary": "#6f5b44",
+              "on-tertiary-container": "#5c5b5b",
+              "on-secondary-fixed-variant": "#5d5b56",
+              "on-primary-fixed-variant": "#6c5842",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#fe8b70",
+              "on-tertiary-fixed": "#4a4949",
+              "surface-dim": "#d9dbcf",
+              "surface-container-highest": "#e2e3d9",
+              "secondary-fixed": "#e6e2db",
+              "secondary-fixed-dim": "#d8d4cd",
+              "primary-container": "#fadec1",
+              "on-primary": "#fff6f0",
+              "surface-bright": "#fbf9f4",
+              "surface-variant": "#e2e3d9",
+              "secondary": "#615f5a",
+              "secondary-dim": "#55534e",
+              "on-secondary-container": "#53524c",
+              "error-dim": "#5c1202",
+              "on-secondary-fixed": "#413f3a"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .font-serif { font-family: 'Noto Serif', serif; }
+      .font-sans { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-sans selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-[#fbf9f4]/80 dark:bg-[#31332c]/80 backdrop-blur-md">
+<nav class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif tracking-tighter text-[#31332c] dark:text-[#fbf9f4]">
+                The Curated Home
+            </div>
+<div class="hidden md:flex items-center space-x-12 font-['Noto_Serif'] antialiased tracking-tight">
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#31332c] dark:hover:text-[#fbf9f4] transition-colors duration-300" href="index.html">Home</a>
+<a class="text-[#6f5b44] dark:text-[#ebd0b4] border-b border-[#6f5b44] pb-1" href="product.html">Products</a>
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#31332c] dark:hover:text-[#fbf9f4] transition-colors duration-300" href="collection.html">Collection</a>
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#31332c] dark:hover:text-[#fbf9f4] transition-colors duration-300" href="shop.html">Shop</a>
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#31332c] dark:hover:text-[#fbf9f4] transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center space-x-6 text-[#6f5b44] dark:text-[#ebd0b4]">
+<button class="hover:opacity-80 transition-opacity duration-300 scale-100 active:scale-98 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:opacity-80 transition-opacity duration-300 scale-100 active:scale-98 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Editorial Hero Section -->
+<section class="relative h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Luxurious minimalist living room with beige linen sofa, warm wood coffee table, large windows with soft natural light, and sculptural organic decor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPiAbHGJOFR5xtQajCw0euPI8o5FoS10TWnzeG6RlANshk0ihswToDZYbREOmcYTKgGHN4Z5mvIx3YXBwHNjsUMEdl6NRIuLOENgeiReJaxmWa9SAnzgTfh1TSIpXrw5LUFrrlz6Hf8SBbiuJcjPhu2B4tWWc_ANAgmLbK0GJlYXAdtXyo_h0nJEJLP7aynaFPlPob03YfAsdEfmGnHdCBfyQOTsIyEHN8QLwNHeQ81zQq9yFxyw3tHL3ZblgG5PltLirVL3aKz5Gs"/>
+<div class="absolute inset-0 bg-on-surface/5"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 w-full">
+<div class="max-w-2xl bg-surface-container-lowest/80 backdrop-blur-xl p-12 rounded-xl shadow-sm border border-outline-variant/10">
+<span class="label-md font-sans uppercase tracking-[0.2em] text-primary mb-6 block">Collection 04</span>
+<h1 class="text-6xl font-serif text-on-surface leading-tight mb-8">Living Room Collection</h1>
+<p class="text-lg font-sans text-on-surface-variant leading-relaxed mb-10">
+                        Inspired by the quietude of Northern landscapes, our Atelier Nordique series brings together raw textures, organic silhouettes, and a palette of earthen neutrals to transform your most lived-in space into a sanctuary of intentional design.
+                    </p>
+<a class="inline-flex items-center text-primary border-b border-primary pb-1 font-medium hover:text-primary-dim transition-colors group" href="collection.html">
+                        Explore the Edit
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Product Grid Section -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto" id="collection">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-20 gap-8">
+<div class="max-w-xl">
+<h2 class="text-4xl font-serif text-on-surface mb-4">Objects of Permanence</h2>
+<p class="text-on-surface-variant">Each piece is selected for its ability to age gracefully, balancing functional utility with sculptural beauty.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-2 rounded-full border border-outline-variant/30 text-sm font-sans hover:bg-surface-container transition-colors">Filters</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant/30 text-sm font-sans hover:bg-surface-container transition-colors">Sort by: Featured</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-20">
+<!-- Product 1: Aurelia Oak Chair -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-xl mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Modern sculptural lounge chair made of light oak wood with beige textured fabric upholstery against a neutral wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTo1Ku96Ieb1zjzWxR__WzmgUvPUuiiBR0B93eBby44qDy00dRngQZ5M0RTrT6qGC3gfnWWWabT9-obPXCeEWgDHfGftwydV1xbM23E0VljCDFjftLNm3Clq_Iq4jRIyOwL1oGMQ9R7B8CW7PT3emPEYhPii3iegFPEr1wfVe1TRqJKlkp2VeA0VwqL9KFo6pyHprHm-iVw0D2CP3GOXNHmYSjYEw3qOo1QULCid0lOgdNzypCJMleiTUzoAdr4PUq2FDIpvORY74g"/>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-serif text-on-surface">Aurelia Oak Chair</h3>
+<span class="text-on-surface-variant font-sans">$1,250</span>
+</div>
+<p class="text-sm text-on-surface-variant font-sans leading-relaxed">Sustainably sourced white oak with a hand-woven linen seat.</p>
+<div class="pt-4 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-3 rounded-md text-sm font-sans font-medium hover:bg-primary-dim transition-colors active:scale-[0.98]">View Details</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-md border border-outline-variant/30 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="favorite">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2: Tactile Linen Throw -->
+<div class="group cursor-pointer lg:mt-12">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-xl mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of a heavy textured linen throw blanket in soft cream color draped over a minimalist sofa." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCBIG1dNleoif0IC2v1QR5a1N5Xnpi6af_-nVGCKtGKPl2hCPmpG7LQkGazB1EBxQ57B6NI8ZI9F52hEt3O51maLI9m0c1VWDMy82RNY4wDT3niI6tPTAHj1jTofMKfogZrm81hrrkSD5vM6VGtuLP1c5KOmJP9iG7c27l8EqWLrXpzTOTqP8uU7JcuFcfnKNCMgU6hWpu2iD6WvZFA2dZabv4bKmBUfgAgIhfcULHGuc3MR_4p6_Auvdy4gkPd6nJ_Dh1E9q-ELYi"/>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-serif text-on-surface">Tactile Linen Throw</h3>
+<span class="text-on-surface-variant font-sans">$240</span>
+</div>
+<p class="text-sm text-on-surface-variant font-sans leading-relaxed">Stone-washed Belgian linen with raw fringe detailing.</p>
+<div class="pt-4 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-3 rounded-md text-sm font-sans font-medium hover:bg-primary-dim transition-colors active:scale-[0.98]">View Details</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-md border border-outline-variant/30 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="favorite">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3: Minimalist Coffee Table -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-xl mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Low-profile circular coffee table in light ash wood with a clean minimalist design in a bright living room." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdrIwns_bf7t-cgMconvUQLMZ4405XyWuPQww5L-unqeYqmqzaoUoZt1WY63jhrm3kFMioqgV7fsNQdJW3aYWCjQrybuz0-YmlAJo-D1KesZGBUxTnHcZ8VSrGBQDSFF-mwQ_KNFVnM8lTLnnQzhi4RKyztWi3lBSMUGClozFXRW7hV7e4w4bWZGkFVPR7Ma4U3okLOzvpZU0vWCdLWS_i9gSQB94GIiKaLa3qFbknAqAjW9vp7IV1Jal-DFvuZsj9aSo8ju6gwWXZ"/>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-serif text-on-surface">Minimalist Coffee Table</h3>
+<span class="text-on-surface-variant font-sans">$890</span>
+</div>
+<p class="text-sm text-on-surface-variant font-sans leading-relaxed">Solid ash wood with a matte water-based finish.</p>
+<div class="pt-4 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-3 rounded-md text-sm font-sans font-medium hover:bg-primary-dim transition-colors active:scale-[0.98]">View Details</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-md border border-outline-variant/30 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="favorite">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4: Soft Wool Rug -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-xl mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Hand-tufted large wool rug in a soft oatmeal color with subtle high-low pile texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAEfDO-ELWhod5fkrczwXft75wkFCYpz5yPcJ37jp0enG-lMJGh9_OLq6maez9HJIZVk4iZidVMPOXcxG0xs4mYmoO14mkmE8xlq2BK3FAuHapu3fooux8kXa6nRPuKAskQR1I5jAfHCeSroeoH4Zq1m5yYZ17qHnxPaIWmrCcUWTg6sZyBdQ7d4raGbN7AFA90wvhy7fORjstcSkBjmUkgikjmkkbZld7HKlzqWbfTVH3b6J2ZoBDhtbsBkKkqqERu5KKvQgz0yRK"/>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-serif text-on-surface">Soft Wool Rug</h3>
+<span class="text-on-surface-variant font-sans">$1,400</span>
+</div>
+<p class="text-sm text-on-surface-variant font-sans leading-relaxed">Hand-knotted Himalayan wool in a natural un-dyed oatmeal hue.</p>
+<div class="pt-4 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-3 rounded-md text-sm font-sans font-medium hover:bg-primary-dim transition-colors active:scale-[0.98]">View Details</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-md border border-outline-variant/30 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="favorite">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 5: Sculptural Marble Lamp -->
+<div class="group cursor-pointer lg:-mt-12">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-xl mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Artistic table lamp with a solid travertine marble base and a soft cream linen shade." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKDMB8MPDE4io_a3uHfS_dJviTi8BkihbO-GnWuT8KVcVqzZvDA-gExU88eFjbdrwYqPNu0VZqxOBzWd3B2VzVKBwqOux54ivu180aoI_cAQ1vek3aZZOUKTw8wcvAN8hCNY-IUYcl0qodEzdkbI0qW-oo1qJhvJxtMkZIpxnFR_S_DzZ6Cd-jAS80m--Gfwa4ovF2klDI-xcraj0X9Z2mBFOIUXu9LviqHyIspWj571KU58ahr72LapCFPICn5kloQ-hBVsKeKqNe"/>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-serif text-on-surface">Sculptural Marble Lamp</h3>
+<span class="text-on-surface-variant font-sans">$420</span>
+</div>
+<p class="text-sm text-on-surface-variant font-sans leading-relaxed">Travertine stone base with a brushed brass dimmer switch.</p>
+<div class="pt-4 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-3 rounded-md text-sm font-sans font-medium hover:bg-primary-dim transition-colors active:scale-[0.98]">View Details</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-md border border-outline-variant/30 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="favorite">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CTA Card -->
+<div class="bg-surface-container rounded-xl p-12 flex flex-col justify-center items-center text-center space-y-6">
+<span class="material-symbols-outlined text-5xl text-primary/40" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="text-2xl font-serif text-on-surface">Custom Curation</h3>
+<p class="text-on-surface-variant font-sans max-w-xs">Looking for a complete room refresh? Book a complimentary session with our atelier designers.</p>
+<button class="border border-primary text-primary px-8 py-3 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300 font-sans font-medium">Book a Consult</button>
+</div>
+</div>
+</section>
+<!-- Editorial Feature -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1">
+<img class="rounded-xl shadow-2xl" data-alt="Modern interior corner featuring a wooden chair, a stack of design books, and soft shadows on a beige wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGcKwFKpGyuQ7fyRfrBXAi9_6h6RvpwN8ZI1qRs3bGPZNpQDPzKEUvDZlbmzvLyjR84tsFi2mMTu7tIdjYtxhLMsKcgX67jH6EHyFFTMG1IFQu86Zx6jpJBVLPZfW_e7H8qBQKGfQWH7FWJ7PctQdPK_8k3MP7h9QE9PXXcXt4s0jsSDve4i_VkEl_LHM9rV7NBeHIMXUc1ElKFySNYb4f-qfcg1C7Ta96PA9iPaFlw73xUuC_-ckOllpCwZQZzPoOOilD00ymzMVV"/>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<h2 class="text-5xl font-serif text-on-surface leading-tight">The Art of Stillness</h2>
+<p class="text-lg text-on-surface-variant font-sans leading-relaxed">
+                        We believe that a well-curated living room should be more than a collection of furniture. It should be a reflection of the pauses between moments. Our 'Atelier Nordique' philosophy prioritizes the tactile experience—the way light hits a marble surface, the warmth of a wool rug underfoot, and the quiet presence of a perfectly crafted oak chair.
+                    </p>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-px bg-primary"></div>
+<span class="font-serif italic text-primary">Elin Varga, Creative Director</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-[#d9dbcf] dark:bg-[#1a1b18]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="text-lg font-serif text-[#31332c] dark:text-[#fbf9f4]">The Curated Home</div>
+<p class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 font-sans text-sm tracking-wide leading-relaxed">
+                    Thoughtfully designed furniture and objects for a life lived intentionally. Rooted in Nordic tradition, curated for the modern home.
+                </p>
+</div>
+<div class="space-y-6">
+<div class="font-['Inter'] text-sm tracking-wide uppercase text-[#6f5b44] dark:text-[#ebd0b4]">Collections</div>
+<ul class="space-y-4 font-['Inter'] text-sm tracking-wide uppercase">
+<li><a class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 hover:text-[#31332c] dark:hover:text-[#fbf9f4] hover:underline underline-offset-4 decoration-1 transition-all duration-300 ease-in-out" href="living.html">Living</a></li>
+<li><a class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 hover:text-[#31332c] dark:hover:text-[#fbf9f4] hover:underline underline-offset-4 decoration-1 transition-all duration-300 ease-in-out" href="dining.html">Dining</a></li>
+<li><a class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 hover:text-[#31332c] dark:hover:text-[#fbf9f4] hover:underline underline-offset-4 decoration-1 transition-all duration-300 ease-in-out" href="bedroom.html">Bedroom</a></li>
+<li><a class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 hover:text-[#31332c] dark:hover:text-[#fbf9f4] hover:underline underline-offset-4 decoration-1 transition-all duration-300 ease-in-out" href="textiles.html">Textiles</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<div class="font-['Inter'] text-sm tracking-wide uppercase text-[#6f5b44] dark:text-[#ebd0b4]">Philosophy</div>
+<ul class="space-y-4 font-['Inter'] text-sm tracking-wide uppercase">
+<li><a class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 hover:text-[#31332c] dark:hover:text-[#fbf9f4] hover:underline underline-offset-4 decoration-1 transition-all duration-300 ease-in-out" href="#">Sustainability</a></li>
+<li><a class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 hover:text-[#31332c] dark:hover:text-[#fbf9f4] hover:underline underline-offset-4 decoration-1 transition-all duration-300 ease-in-out" href="#">Journal</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<div class="font-['Inter'] text-sm tracking-wide uppercase text-[#6f5b44] dark:text-[#ebd0b4]">Connect</div>
+<form class="flex flex-col space-y-4">
+<input class="bg-transparent border-b border-[#31332c]/20 py-2 text-sm focus:outline-none focus:border-[#6f5b44] transition-colors" placeholder="Email Address" type="email"/>
+<button class="text-left font-['Inter'] text-xs tracking-widest uppercase hover:text-[#6f5b44] transition-colors">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="px-12 py-8 max-w-screen-2xl mx-auto border-t border-[#31332c]/5">
+<p class="font-['Inter'] text-xs tracking-wide uppercase text-[#31332c]/60 dark:text-[#fbf9f4]/60">© 2024 The Curated Home. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,1 @@
+let myItems = JSON.parse(localStorage.getItem('cart')); console.log(myItems);

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curated Home | Modern Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface-variant": "#5e6058",
+              "inverse-on-surface": "#9e9d99",
+              "background": "#fbf9f4",
+              "on-error": "#fff7f6",
+              "surface-container-highest": "#e2e3d9",
+              "surface": "#fbf9f4",
+              "error-dim": "#5c1202",
+              "primary": "#6f5b44",
+              "surface-container-low": "#f5f4ed",
+              "surface-tint": "#6f5b44",
+              "secondary-container": "#e6e2db",
+              "secondary-dim": "#55534e",
+              "on-tertiary-fixed": "#4a4949",
+              "primary-fixed-dim": "#ebd0b4",
+              "on-tertiary-container": "#5c5b5b",
+              "tertiary": "#5f5f5f",
+              "secondary-fixed": "#e6e2db",
+              "error-container": "#fe8b70",
+              "surface-container": "#efeee6",
+              "error": "#9e422c",
+              "tertiary-fixed-dim": "#e7e5e4",
+              "on-surface": "#31332c",
+              "secondary": "#615f5a",
+              "on-primary-container": "#614e39",
+              "surface-variant": "#e2e3d9",
+              "on-primary": "#fff6f0",
+              "primary-fixed": "#fadec1",
+              "on-tertiary": "#fbf8f8",
+              "tertiary-fixed": "#f6f3f2",
+              "on-secondary": "#fdf8f1",
+              "on-primary-fixed": "#4e3c28",
+              "tertiary-dim": "#535353",
+              "on-secondary-fixed": "#413f3a",
+              "outline": "#797c73",
+              "surface-container-high": "#e8e9e0",
+              "tertiary-container": "#f6f3f2",
+              "secondary-fixed-dim": "#d8d4cd",
+              "primary-dim": "#624f39",
+              "inverse-surface": "#0e0e0c",
+              "on-secondary-container": "#53524c",
+              "on-error-container": "#742410",
+              "outline-variant": "#b1b3a9",
+              "surface-dim": "#d9dbcf",
+              "on-primary-fixed-variant": "#6c5842",
+              "on-background": "#31332c",
+              "primary-container": "#fadec1",
+              "inverse-primary": "#fde1c4",
+              "on-tertiary-fixed-variant": "#676666",
+              "on-secondary-fixed-variant": "#5d5b56",
+              "surface-bright": "#fbf9f4",
+              "surface-container-lowest": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-[#fbf9f4]/80 dark:bg-[#31332c]/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-serif italic text-[#31332c] dark:text-[#fbf9f4]" href="index.html">The Curated Home</a>
+<div class="hidden md:flex gap-8">
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#6f5b44] text-xs font-label uppercase tracking-widest transition-colors duration-300" href="index.html">Home</a>
+<a class="text-[#6f5b44] dark:text-[#ebd0b4] border-b border-[#6f5b44] pb-1 text-xs font-label uppercase tracking-widest" href="product.html">Products</a>
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#6f5b44] text-xs font-label uppercase tracking-widest transition-colors duration-300" href="collection.html">Collection</a>
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#6f5b44] text-xs font-label uppercase tracking-widest transition-colors duration-300" href="shop.html">Shop</a>
+
+<a class="text-[#31332c]/70 dark:text-[#fbf9f4]/70 hover:text-[#6f5b44] text-xs font-label uppercase tracking-widest transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+</div>
+<div class="flex items-center gap-6 text-[#6f5b44] dark:text-[#ebd0b4]">
+<button class="hover:text-[#6f5b44] transition-colors duration-300 scale-102 transition-transform duration-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="relative hover:text-[#6f5b44] transition-colors duration-300 scale-102 transition-transform duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 rounded-full flex items-center justify-center">1</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="max-w-screen-2xl mx-auto px-8 py-12 md:py-20">
+<!-- Breadcrumbs -->
+<nav class="mb-12 flex items-center gap-2 text-on-surface-variant text-sm font-label uppercase tracking-wider">
+<a class="hover:text-primary" href="shop.html">Shop</a>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<a class="hover:text-primary" href="collection.html">Ceramics</a>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="text-on-surface">Handcrafted Ceramic Vase</span>
+</nav>
+<!-- Product Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Gallery: Asymmetric Layout -->
+<div class="lg:col-span-7 grid grid-cols-12 gap-4">
+<div class="col-span-2 space-y-4">
+<button class="w-full aspect-square overflow-hidden rounded-lg outline outline-2 outline-primary outline-offset-2">
+<img class="w-full h-full object-cover" data-alt="Close-up of a textured beige ceramic vase showing handcrafted clay details and subtle glaze variations" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYGMNSACjHrKhT2U4L9n5WbKsPwtZiz-FNK5Un3W0o-3cpAXnn7RCH-b9rQzVFYfdWKGRqgtmAtN6xaQuURUrbh8YocAVHQO_RmRrR52tZpTHZ8BE93pMpFlNF1hTmEetbTUkPvZOMBbZ8lHupEKn-nMd_zg215DqQhybM20tAkAyr7TUv3d34LmHm_7nRV8OT9Fx4drTQQQRINNNcr8hD5b5Fayzh3jqUfYikePiihQ9wkA4MdtNt4Pf_4EhPaTsUUukQbj8sDbx_"/>
+</button>
+<button class="w-full aspect-square overflow-hidden rounded-lg opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Ceramic vase placed on a minimalist wooden shelf with soft side lighting and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDKEIaHVV4tSTqTPU8FzvGxx8z9kuRsjFatx7uhHJ7vxhT4_yFT3XXmD97-fKzupg0M3OSyKqO9z0v3QTIhqHzn732noZBZZagBj1mz0uwhUzeT5sC_6Mw8RAiWx_dPRvXvOTM4s_dIndmzDP9Sa9VPxTygJ5bvZA2Xrd0tQwJOr5VkFIBQX-ECtUnID_dQKoXTaAACM1iAQz2IlxXU8E-TXIMphBmQZybLWv3x2y-x23c0gsDD6C92Niox3IXWJ0PccIHLFgCmpJ9"/>
+</button>
+<button class="w-full aspect-square overflow-hidden rounded-lg opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Top view of a handcrafted vase revealing the organic rim and artisanal interior finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Gd_84SLTt4RE3r6cA6BkBVGtUAHFfq7fpODH_tMOwCLf8UUXuvkJsWBjPjv3TP_BEFKPvUy2oi4Vj-X_olTVe2SFfkEO3tDv4SZvEOzzAkRMtn4HIV4O8InGlh-aZb4QD2nA9mKFGG-EA43dLPPIAoGrPWajIFP7qGHP4zio83a1obquESmXOjA5MoBNm9ZYYIYI9hbICT-3jeommY70uMspRij4ZDaKN2OSVZA4OPlos8l2zvUc5USDlizAs_oYPqBwdPu5hjeR"/>
+</button>
+</div>
+<div class="col-span-10 relative group overflow-hidden rounded-xl bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Main product shot of a tall elegant handcrafted ceramic vase with a matte earth-tone finish against a neutral wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlbZv7XVn4qgjhexOcDSLMhFe2TGDe97bb1u2iGM7_7wJKCnra4309XkEZMJTyWd8FtPHbDGvjqAsZo6wgreOSUlstKEYftGCIJFJ77eFyKPMlH4PC_J8pLasb3Hqzi1nuzQPKmurmgn79KphJftCpdVjlEldJ3bb92vox2dk3kiyFFgOAIDy_criNpJyToUz2WujgWGfUmFkEPZALdFVJbiKOn4MFrIMfe_bzYMK-5uQG9dAYqGJtJuQ6th1g4jObroURDs7JuKhD"/>
+<div class="absolute top-6 right-6">
+<span class="bg-primary-fixed-dim text-on-primary-fixed text-[10px] font-label uppercase tracking-widest px-3 py-1.5 rounded-full shadow-sm">Artisan Edition</span>
+</div>
+</div>
+</div>
+<!-- Product Info -->
+<div class="lg:col-span-5 sticky top-32">
+<div class="space-y-8">
+<header class="space-y-4">
+<h1 class="text-5xl font-serif text-on-surface leading-tight tracking-tight">Handcrafted Ceramic Vase</h1>
+<p class="text-3xl font-light text-primary tracking-tight">$45.00</p>
+</header>
+<div class="space-y-6">
+<div class="prose prose-on-surface max-w-none">
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                                Each piece is individually thrown on the wheel and finished with a unique matte glaze that highlights the natural movement of the clay. Inspired by the soft contours of the coastal landscape, this vase serves as a sculptural statement piece even when empty.
+                            </p>
+</div>
+<div class="pt-6 grid grid-cols-2 gap-8 border-t border-outline-variant/15">
+<div>
+<h4 class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant mb-2">Materials</h4>
+<p class="text-sm font-medium">Stone-fired Clay, Matte Earth Glaze</p>
+</div>
+<div>
+<h4 class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant mb-2">Dimensions</h4>
+<p class="text-sm font-medium">12" H x 6" W</p>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="space-y-6 pt-8">
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container-low rounded-lg p-1">
+<button class="w-10 h-10 flex items-center justify-center hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<span class="w-12 text-center font-medium">1</span>
+<button class="w-10 h-10 flex items-center justify-center hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<button class="flex-1 bg-primary text-on-primary py-4 px-8 rounded-lg font-medium hover:bg-primary-dim transition-all duration-300 transform active:scale-95 shadow-lg shadow-primary/10">
+                                Add to Cart
+                            </button>
+</div>
+<button class="w-full flex items-center justify-center gap-2 text-on-surface-variant hover:text-on-surface transition-colors py-2 group">
+<span class="material-symbols-outlined group-hover:fill-current">favorite</span>
+<span class="text-xs font-label uppercase tracking-widest">Add to Wishlist</span>
+</button>
+</div>
+<!-- Shipping Info -->
+<div class="p-6 bg-surface-container-low rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<div class="space-y-1">
+<p class="text-sm font-medium">Complimentary Shipping</p>
+<p class="text-xs text-on-surface-variant">Arrives in sustainable packaging within 3-5 business days.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Products Section -->
+<section class="mt-32 pt-20 border-t border-outline-variant/15">
+<div class="flex justify-between items-end mb-12">
+<div class="space-y-2">
+<h2 class="text-3xl font-serif">You May Also Like</h2>
+<p class="text-on-surface-variant">Curated pairings for a cohesive home.</p>
+</div>
+<a class="text-xs font-label uppercase tracking-widest border-b border-primary pb-1 hover:text-primary transition-colors" href="collection.html">View All Collection</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Product Card 1 -->
+<div class="group space-y-4">
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist linen throw pillow in a soft oatmeal color on a designer chair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBsv-jL-tMWAXOsczN6nfH8vXKTvyEfHqfcdSug2dkSQZtLt0EFkWO52mYaC71I7kDPF_d_KocD-zzzAp2b2TGeiqmRPCVs5Wz7N4d_zsvy8M8rbfGilNSN88MgCOC-yLCy8riZA5rEGpA3L1YaOMOzZp-iJeLDHmHfmEzY7LZHg36JgKwHjgR0zhbNeoiY-5kJ9YiQSgV7w1OYSfms59cXTWWQZnU5W_mUZxd3S7338pKmix2lGBnvTOXyQSzA2vWSJMQh4--NXt4"/>
+<button class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur p-3 rounded-full opacity-0 group-hover:opacity-100 transition-all transform translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium group-hover:text-primary transition-colors">Raw Linen Cushion</h3>
+<p class="text-on-surface-variant text-sm">$38.00</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group space-y-4">
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Scented luxury candle with a natural wood wick in an amber glass jar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3aAA6tF6ksji_KqT0znXuVDd1Wz9Uoqrhjv2_66q6Wyvo7FSc_7_AVT6JKs79YcaGlgY-Q-2xf-Jvh80d2xUPZfj-E6GKTLtzL-0gd1z2DIwkVgKFcCZOAdgRFEM6CuSZuT91tQFrEJ98UzvD-9lNvBELs5b0hfYT6z0pW5y8ntOmORP0HXruRQfaUM0YHLurDYxV34ryYBngMl3os4OhACeEAJoolzonidYZeltkcCHfaE1Vgj5IKnJ9248Y4258vGoRQpr3wBSH"/>
+<button class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur p-3 rounded-full opacity-0 group-hover:opacity-100 transition-all transform translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium group-hover:text-primary transition-colors">Smoked Sandalwood Candle</h3>
+<p class="text-on-surface-variant text-sm">$24.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group space-y-4">
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Set of two artisan wooden serving spoons with organic carved shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC63nATpvFsI7PzmEFjkcNn1Xm1EhW2dekipJHsq9BQ9HIWB-GI2Ym9hGIqIsTrBZlFV_Fo6TUYv-aEQjzXxmf9JX9RjdMUBCBp4SYHInd_Kq2kDh29U0RNfubkAa3KJubzWd2IpuVPacWrVlD7tF5WNwPdPrkvguXucPUbdC0OWY3llBApyO39voEt9uigZqhe_md3TOjQRduU-WMCnvIxcbc8j51h0gaN87DJyRmj7nsTW0-ZRpYxpY9c0mHf_X3CPGCOYlyF_xtl"/>
+<button class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur p-3 rounded-full opacity-0 group-hover:opacity-100 transition-all transform translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium group-hover:text-primary transition-colors">Carved Oak Servers</h3>
+<p class="text-on-surface-variant text-sm">$52.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#d9dbcf] dark:bg-[#1a1c18] w-full pt-16 pb-8 mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-screen-2xl mx-auto text-left">
+<div class="md:col-span-1 space-y-6">
+<a class="text-xl font-serif text-[#31332c] dark:text-[#fbf9f4]" href="index.html">The Curated Home</a>
+<p class="text-[#31332c]/60 dark:text-[#fbf9f4]/60 text-sm leading-relaxed">
+                    Elevating the everyday through thoughtful design and artisan craftsmanship.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#6f5b44] dark:text-[#ebd0b4] font-serif font-medium">Shop</h4>
+<ul class="space-y-2 text-sm text-[#31332c]/60 dark:text-[#fbf9f4]/60">
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="collection.html">Ceramics</a></li>
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="textiles.html">Textiles</a></li>
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="lighting.html">Lighting</a></li>
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="new-arrivals.html">New Arrivals</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#6f5b44] dark:text-[#ebd0b4] font-serif font-medium">Information</h4>
+<ul class="space-y-2 text-sm text-[#31332c]/60 dark:text-[#fbf9f4]/60">
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="privacy.html">Privacy Policy</a></li>
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="terms.html">Terms of Service</a></li>
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="shipping.html">Shipping &amp; Returns</a></li>
+<li><a class="hover:underline decoration-[#6f5b44] underline-offset-4 transition-opacity" href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#6f5b44] dark:text-[#ebd0b4] font-serif font-medium">Join Our Atelier</h4>
+<p class="text-xs text-[#31332c]/60 dark:text-[#fbf9f4]/60">Sign up for early access to new collections.</p>
+<div class="flex border-b border-[#6f5b44]/30 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-sm flex-1 placeholder:text-[#31332c]/40" placeholder="Email Address" type="email"/>
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="mt-16 px-8 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center pt-8 border-t border-on-surface/5">
+<p class="text-xs text-[#31332c]/60 dark:text-[#fbf9f4]/60">© 2024 The Curated Home. All rights reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="text-[#31332c]/60 hover:text-primary transition-colors" href=""><span class="material-symbols-outlined">public</span></a>
+<a class="text-[#31332c]/60 hover:text-primary transition-colors" href=""><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+</footer>
+<!-- Cart Notification Toast (Hidden by default) -->
+<div class="fixed bottom-8 right-8 z-[100] transform translate-y-24 opacity-0 transition-all duration-500" id="cart-notification">
+<div class="bg-surface-container-lowest border border-outline-variant/20 p-4 rounded-xl shadow-2xl flex items-center gap-4 max-w-xs">
+<div class="w-12 h-12 rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Small thumbnail of the ceramic vase" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdbyOl8H-pqPHRwr_3OkhU1Be2NZTRIl_aPqSEBj5cxMQOG16lq_zaODrPUACDcXCah5h5gw_BrVs0X_wZINYQ0FQ4bPuF2BdBTPyxhl_trgj5UtH_k_wI_6FT8b0Zx7aopfMaKmb8rtVNYGGJD0Ju6R2QhxfiBpDyDO-FsKfossXxSIn8nT7nUpUL1eGqtJfojuykqO3vXV-LZb5FYDSkVnnjv7MsGcAW7d3xg5h7PuWc5xV6OzOtclKvShfJt753zaH7llYmCvzp"/>
+</div>
+<div>
+<p class="text-sm font-medium">Added to Cart</p>
+<p class="text-xs text-on-surface-variant">Handcrafted Ceramic Vase</p>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="hideNotification()">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</div>
+<script>
+        // Simple Interaction logic for demo
+        const addToCartBtn = document.querySelector('button.bg-primary');
+        const notification = document.getElementById('cart-notification');
+        
+        addToCartBtn.addEventListener('click', () => {
+            // Show notification
+            notification.classList.remove('translate-y-24', 'opacity-0');
+            notification.classList.add('translate-y-0', 'opacity-100');
+            
+            // Auto hide after 3 seconds
+            setTimeout(() => {
+                hideNotification();
+            }, 3000);
+        });
+
+        function hideNotification() {
+            notification.classList.add('translate-y-24', 'opacity-0');
+            notification.classList.remove('translate-y-0', 'opacity-100');
+        }
+    </script>
+</body></html>

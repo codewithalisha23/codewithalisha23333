@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ceramics | Atelier Nordique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#e7e5e4",
+              "outline-variant": "#b1b3a9",
+              "on-surface-variant": "#5e6058",
+              "surface": "#fbf9f4",
+              "surface-container-low": "#f5f4ed",
+              "tertiary": "#5f5f5f",
+              "background": "#fbf9f4",
+              "on-tertiary-fixed": "#4a4949",
+              "on-error-container": "#742410",
+              "on-tertiary": "#fbf8f8",
+              "secondary": "#615f5a",
+              "secondary-dim": "#55534e",
+              "outline": "#797c73",
+              "tertiary-container": "#f6f3f2",
+              "secondary-container": "#e6e2db",
+              "surface-container-highest": "#e2e3d9",
+              "secondary-fixed-dim": "#d8d4cd",
+              "on-secondary": "#fdf8f1",
+              "on-background": "#31332c",
+              "surface-tint": "#6f5b44",
+              "on-error": "#fff7f6",
+              "surface-container-lowest": "#ffffff",
+              "primary": "#6f5b44",
+              "on-secondary-fixed": "#413f3a",
+              "surface-bright": "#fbf9f4",
+              "primary-container": "#fadec1",
+              "on-tertiary-fixed-variant": "#676666",
+              "primary-dim": "#624f39",
+              "primary-fixed-dim": "#ebd0b4",
+              "tertiary-dim": "#535353",
+              "on-surface": "#31332c",
+              "on-primary-container": "#614e39",
+              "error-dim": "#5c1202",
+              "inverse-on-surface": "#9e9d99",
+              "error-container": "#fe8b70",
+              "on-secondary-fixed-variant": "#5d5b56",
+              "on-tertiary-container": "#5c5b5b",
+              "surface-container-high": "#e8e9e0",
+              "on-primary-fixed-variant": "#6c5842",
+              "surface-variant": "#e2e3d9",
+              "on-primary-fixed": "#4e3c28",
+              "primary-fixed": "#fadec1",
+              "secondary-fixed": "#e6e2db",
+              "inverse-surface": "#0e0e0c",
+              "inverse-primary": "#fde1c4",
+              "on-secondary-container": "#53524c",
+              "tertiary-fixed": "#f6f3f2",
+              "surface-dim": "#d9dbcf",
+              "on-primary": "#fff6f0",
+              "error": "#9e422c",
+              "surface-container": "#efeee6"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-active {
+            border-bottom: 1px solid #6f5b44;
+            padding-bottom: 4px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f4]/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-serif text-[#31332c] uppercase tracking-widest" href="index.html">Atelier Nordique</a>
+<div class="hidden md:flex gap-8">
+<a class="text-[#31332c] hover:text-[#6f5b44] transition-colors duration-300 font-inter text-sm tracking-loose uppercase" href="furniture.html">Furniture</a>
+<a class="text-[#31332c] hover:text-[#6f5b44] transition-colors duration-300 font-inter text-sm tracking-loose uppercase" href="lighting.html">Lighting</a>
+<a class="text-[#31332c] hover:text-[#6f5b44] transition-colors duration-300 font-inter text-sm tracking-loose uppercase" href="decor.html">Decor</a>
+<a class="text-[#6f5b44] border-b border-[#6f5b44] pb-1 font-inter text-sm tracking-loose uppercase" href="ceramics.html">Ceramics</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#6f5b44] scale-100 active:scale-95 transition-transform">shopping_bag</button>
+<button class="material-symbols-outlined text-[#6f5b44] scale-100 active:scale-95 transition-transform">person</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center px-8 md:px-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Ceramics Hero" class="w-full h-full object-cover grayscale-[20%] brightness-95" data-alt="Close-up of textured ceramic surfaces with organic earth tones and soft dramatic shadows in a bright minimalist studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDbf9zEZGyNbxjF7-_fbbMVjO01D8skW8jqsIk8bihFlPgqRActpsKOBmRJcr--2H7qwlbL_H7Zj9I6fblH5AfpQJ7KMxNgLXJFIMGFOozWPcRigYkHvOoqs-d8_U1q5gmMmhDgIArMH9UTGv3yS27-gzletlI-h710X1Z4tBuXQj46-waWhp9TR1kawApCHE3ecFXtlroL8GJtJn1CvDyaQw4b8LODAETf3b2_ZDIMU7XopoMCSWvgW7VBBALRbMma7RmZYwBFmYJ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h1 class="font-headline text-5xl md:text-7xl tracking-tight text-on-surface mb-8">Ceramics: Earth &amp; Hand</h1>
+<p class="text-lg md:text-xl text-on-surface-variant font-light leading-relaxed mb-10 max-w-lg">
+                    A tactile exploration of form and material. Each piece in our collection is unique, bearing the subtle marks of its maker.
+                </p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-md font-label uppercase tracking-widest text-sm hover:bg-primary-dim transition-colors duration-300">
+                    Explore the Collection
+                </button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="max-w-screen-2xl mx-auto px-8 py-32">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div>
+<span class="text-primary font-label uppercase tracking-[0.2em] text-xs">Curated Selection</span>
+<h2 class="font-headline text-4xl mt-4">Essential Vessels</h2>
+</div>
+<div class="flex gap-4">
+<span class="text-sm font-label uppercase text-on-surface-variant">Filter by Material</span>
+<button class="border-b border-outline-variant text-sm pb-1">Stoneware</button>
+<button class="border-b border-outline-variant text-sm pb-1 opacity-50">Porcelain</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-24">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-lg mb-6">
+<img alt="Raw Clay Serving Bowl" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Handcrafted raw clay serving bowl with uneven edges and beautiful matte earthy texture on a stone plinth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyD0tu1-5V5ZhgUETs73Cakad6K67aP54CZEunOJHjOf5xckzmb2AhWJKIfbGcZVbJnxphHStJOAjU9P5FiggpgHNwlY6ZQLnlfzxoTU0b3KKBVmGP300vmkssLsUYMReoGB5FsD5V45E76CY_vQoO4sHzc6wjEjgu_oehtJ85qEGXVrajvWLfDAQq9OJWchffhGJJCIpuEM1vcPo79gxdyo7hFLkYDrozL_SrIjJ-MFJJIapOms0f-AVZw0Bh9al50rxn2Tg-3d9T"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl mb-1">Raw Clay Serving Bowl</h3>
+<p class="text-on-surface-variant text-sm font-light italic">Natural Unfinished Exterior</p>
+</div>
+<span class="font-label text-sm text-primary">$120</span>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer pt-12 md:pt-24">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-lg mb-6">
+<img alt="Stoneware Pitcher" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Minimalist stoneware pitcher with a slender handle and speckled glaze finish against a neutral backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuMK9aw462UMKwEofiXj1ZdBI8M9-85hSp5_A1i5BpoS1f8H4O00tRcQSmHzPXcH-VtNZmPl75J4Q6YcgVbFVh3p7o-st0OjtDAkjbFgzQAhW2tSPcRZqOxBqAn4_ibwydn_8ZuzmfJnHB7xkcYCXF8nOYW_0YJnVykaGg8GNCK0QTI6rdQae1_kBsWojIJM-pwDzcsdbvd7vGwwriMQfyNPdRCiIDU0Y3R6nNKdK2iMwUBViL8kxI3taoESOIRXpuY_7u1yzQDZDj"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl mb-1">Stoneware Pitcher</h3>
+<p class="text-on-surface-variant text-sm font-light italic">Oatmeal Speckled Glaze</p>
+</div>
+<span class="font-label text-sm text-primary">$85</span>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-lg mb-6">
+<img alt="Hand-Thrown Espresso Cups" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A set of three hand-thrown ceramic espresso cups with organic shapes and various neutral glaze dips" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_Rr0E2DNWwl4H6PQAuuxjueXYwdz5wSrjF5Z5cekVJJFUHvZWJTFg7PA24xEWeIAt985bVqmlksQTc3QM1T6fySZ2bLCTu4C3SOg3r-Rrvd-c_Z5xT5ll7Oum83qY27L2nRaE0oGOhNMYiCSC2P0N5ekhADxckl8W9i3wEWerEHH4bJ8fQ42-AP49HLJOvW-Cp-tvC9dOdnV--9tmD7iU8uuPX9FT4gkfl8wrSujWRSNH3GnhK9u0q2MmOk1qVpos657Kuqy4nPMN"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl mb-1">Hand-Thrown Espresso Cups</h3>
+<p class="text-on-surface-variant text-sm font-light italic">Set of Two / Mist Gray</p>
+</div>
+<span class="font-label text-sm text-primary">$48</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Storytelling Section -->
+<section class="bg-surface-container-low py-32 mt-20">
+<div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="relative order-2 md:order-1">
+<div class="grid grid-cols-2 gap-4">
+<img alt="The Maker" class="w-full h-80 object-cover rounded-lg" data-alt="Artisans hands covered in clay working on a pottery wheel in a sunlit dusty studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC56CuwoAiqcoDhYmD7rDAArjfg25LcCJO0QBLeoEc6_90skC8LUMtHlGCRwrBWnRz9EusBMTNUOrw3YznEF_j4s95AWLw8X7T9l06Bb72pnqTAZoHjwDkxTGI_vEtvC5CH97Bda58K-VmRDZMUMqdgpHr2g6ZTxuO7Nn46qevz8sDNEIazirbgWks366dNhco2XCR-2XKVCVN_ZS2q64kLqBdEs0v_QWxDGMY5ZSAo712LUHcIS_cigEA5kkZ6LRpbCJIMfH0ss2cE"/>
+<img alt="Natural Glazes" class="w-full h-80 object-cover rounded-lg mt-12" data-alt="Macro detail of raw ceramic glazes being mixed in wooden bowls with natural pigments" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-aYHrDCovvfS1_DAZM1UgniH_fRl6kjde9c23ksFulw1T5aRPwcM1DfeVhHnhH6RhgFfqcNaNMfJ0rJ9qWrSLXF9OQnGexySs9cc1F9FvpwDN6f6XQdz6RPAGzi9e7l6k6cEnXCAqmz6yAUhDv1g2PdXbhjonBk1CU68H1d9-1GSYqZSNLHATIbgV9MUNSdb3G8IVoYTdYhXn-TSOh1B8DeIlS-lWaZ__sipVZMrV2vYibS9GvhBjpZLEZ72peeuxKescrWw1xx81"/>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<span class="text-primary font-label uppercase tracking-[0.2em] text-xs">Our Process</span>
+<h2 class="font-headline text-5xl mt-6 mb-8 leading-tight">The Kiln &amp; The Maker</h2>
+<div class="space-y-6 text-on-surface-variant font-light leading-relaxed text-lg">
+<p>
+                            In our Nordic atelier, we believe that objects should carry the soul of the earth. Our ceramics are not mass-produced; they are born from slow, intentional gestures. We use locally sourced clay and develop our own reactive glazes inspired by the lichen, stone, and mist of the Scandinavian landscape.
+                        </p>
+<p>
+                            Each piece spends days in the kiln, where high heat transforms raw minerals into permanent artifacts. This ancient dialogue between heat and earth ensures that no two vessels are ever identical—each carries its own unique landscape of textures and tones.
+                        </p>
+</div>
+<a class="inline-block mt-12 group" href="#">
+<span class="font-label uppercase tracking-widest text-xs text-primary">Read the Atelier Journal</span>
+<div class="h-px w-full bg-primary mt-1 group-hover:scale-x-110 transition-transform origin-left"></div>
+</a>
+</div>
+</div>
+</section>
+<!-- Secondary Collection Banner -->
+<section class="max-w-screen-2xl mx-auto px-8 py-32">
+<div class="relative h-[600px] rounded-xl overflow-hidden group">
+<img alt="Atmospheric Ceramics" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105" data-alt="Stylized still life of various ceramic vessels arranged on a wooden table in soft morning light with garden view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo4cWlTD30D5Wuk97J4LgkyaaMI4QI-KipbgyIxFmifd7DTUkX3HjLeICqod-rEkaGm8bba3_zmcxAhHDowTZwfSbuwH2DpDrJkDZedXnNEHnCpzprtaBikgG_AHhmv0QBGIznxOwDRdwOWeCAmLJNV9FG1w1tiqwU7kzEc_u26G25mDKTN4DLi3aT1ppiCf72GJlqPQlxwcqKh-ccwqVIotmwyhuTJpWWL-BKQIoAPzRPGfJdjfUva-otZZThLZTEL3osr1qUKPYt"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center p-8">
+<h3 class="font-headline text-4xl md:text-5xl text-white mb-6">Objects of Permanence</h3>
+<p class="text-white/90 max-w-lg mb-8 font-light italic">"A home is a collection of memories held in physical form."</p>
+<button class="bg-white text-[#31332c] px-8 py-3 rounded-md font-label uppercase tracking-widest text-xs hover:bg-surface-container-low transition-colors">
+                        View Limited Editions
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#d9dbcf] w-full py-20 px-12 mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="font-noto-serif text-lg italic text-[#31332c]">Atelier Nordique</div>
+<p class="text-[#6f5b44] opacity-80 text-sm leading-relaxed">Curating objects that define the atmosphere of a home through tactile materiality and honest craft.</p>
+</div>
+<div>
+<h4 class="font-inter text-sm tracking-loose uppercase mb-6 font-bold text-[#31332c]">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-[#6f5b44] opacity-80 text-sm font-inter tracking-loose uppercase hover:underline decoration-1 underline-offset-4 transition-all" href="#">Sustainability</a></li>
+<li><a class="text-[#6f5b44] opacity-80 text-sm font-inter tracking-loose uppercase hover:underline decoration-1 underline-offset-4 transition-all" href="#">Shipping</a></li>
+<li><a class="text-[#6f5b44] opacity-80 text-sm font-inter tracking-loose uppercase hover:underline decoration-1 underline-offset-4 transition-all" href="#">Atelier Journal</a></li>
+<li><a class="text-[#6f5b44] opacity-80 text-sm font-inter tracking-loose uppercase hover:underline decoration-1 underline-offset-4 transition-all" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-inter text-sm tracking-loose uppercase mb-6 font-bold text-[#31332c]">Social</h4>
+<ul class="space-y-4">
+<li><a class="text-[#6f5b44] opacity-80 text-sm font-inter tracking-loose uppercase hover:underline decoration-1 underline-offset-4 transition-all" href="#">Instagram</a></li>
+<li><a class="text-[#6f5b44] opacity-80 text-sm font-inter tracking-loose uppercase hover:underline decoration-1 underline-offset-4 transition-all" href="#">Pinterest</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-inter text-sm tracking-loose uppercase mb-6 font-bold text-[#31332c]">Newsletter</h4>
+<div class="flex flex-col gap-4">
+<input class="bg-transparent border-b border-[#6f5b44]/30 py-2 text-sm focus:outline-none focus:border-[#6f5b44] transition-colors" placeholder="YOUR EMAIL" type="email"/>
+<button class="text-xs uppercase tracking-[0.2em] text-[#31332c] text-left">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto border-t border-[#6f5b44]/10 mt-20 pt-8 flex justify-between items-center">
+<p class="text-[#6f5b44] opacity-80 text-xs font-inter uppercase tracking-loose">© 2024 Atelier Nordique. Curating Permanence.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-[#6f5b44]">public</span>
+<span class="material-symbols-outlined text-[#6f5b44]">payments</span>
+</div>
+</div>
+</footer>
+<script src="app.js"></script>
+</body></html>
